@@ -1,0 +1,1 @@
+Build the entry in this session: design the game, write the game code and main.ts fresh, take real screenshots, and commit the result.

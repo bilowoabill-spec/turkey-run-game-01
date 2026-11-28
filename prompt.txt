@@ -1,0 +1,1 @@
+Build a turkey escape game: a turkey runs 1,400 m from the farmyard through the barn to the kitchen, chased by the farmer, jumping fences, dodging falling carving knives, hiding in haystacks, with a title screen, HUD of score, distance and lives, end screens for caught or escaped with restart, in a static site under game/ with 4 real screenshots.
